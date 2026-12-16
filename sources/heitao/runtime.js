@@ -532,6 +532,9 @@ function playerId(raw) {
 function readPlayerConfig(body) {
   let $as119 = body.indexOf("player_aaaa");
   if ($as119 < 0) {
+    if (body.indexOf("\u672C\u7247\u4E3A\u4F1A\u5458\u4E13\u4EAB") >= 0 || body.indexOf("pw-gate") >= 0 || body.indexOf("\u5F00\u901A\u4F1A\u5458") >= 0) {
+      throw new Error("\u9ED1\u6843\u8BE5\u96C6\u9700\u5F00\u901A\u4F1A\u5458\u6216\u767B\u5F55");
+    }
     throw new Error("\u9ED1\u6843\u64AD\u653E\u5668\u672A\u8FD4\u56DE\u914D\u7F6E");
   }
   let $as120 = body.slice($as119);

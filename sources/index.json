@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generatedAt": "2026-12-09T00:16:46.769Z",
+  "generatedAt": "2026-12-16T10:42:26.491Z",
   "modules": [
     {
       "id": "huangguo-video",
@@ -119,8 +119,8 @@
       "api": 1,
       "sha256": {
         "manifest.json": "a5ea87f19137fdb4d770d249faae97dcda48b4c320ade9b59658b69f680897af",
-        "main.js": "5f59ad4e21da7d272ee1efd76fd21e18b9f640524006325a35f5d437147b75a1",
-        "runtime.js": "19d4f2d58bf5e2880fe9c542c59a42815a9a279c2a6847e34575c7b51a949b6d"
+        "main.js": "0374efbbed713760312317f8c97d035970d60e2a05ef0f733a7b2ec88a615055",
+        "runtime.js": "c7c38469fc11adc21b7fb1dccc2ab1ebf1c54951fcfac315026a92e0ab21c53c"
       }
     },
     {
