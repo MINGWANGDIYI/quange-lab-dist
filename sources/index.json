@@ -1,9 +1,10 @@
 {
   "format": 2,
-  "generatedAt": "2026-12-16T10:42:26.491Z",
+  "generatedAt": "2026-12-21T14:13:59.736Z",
   "modules": [
     {
       "id": "huangguo-video",
+      "name": "黄果视频",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -15,6 +16,7 @@
     },
     {
       "id": "huangguoai",
+      "name": "黄果 AI",
       "version": "1.0.2",
       "adult": true,
       "api": 1,
@@ -26,6 +28,7 @@
     },
     {
       "id": "guipian",
+      "name": "鬼片",
       "version": "1.0.1",
       "adult": false,
       "api": 1,
@@ -37,6 +40,7 @@
     },
     {
       "id": "ikanbot",
+      "name": "爱看机器人",
       "version": "1.0.4",
       "adult": false,
       "api": 1,
@@ -48,6 +52,7 @@
     },
     {
       "id": "jinguoduanju",
+      "name": "禁果短剧",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -59,6 +64,7 @@
     },
     {
       "id": "sorani",
+      "name": "青空",
       "version": "1.0.5",
       "adult": false,
       "api": 1,
@@ -70,6 +76,7 @@
     },
     {
       "id": "hanxiaoquan",
+      "name": "韩小圈",
       "version": "1.0.1",
       "adult": false,
       "api": 1,
@@ -81,6 +88,7 @@
     },
     {
       "id": "huangju",
+      "name": "剧果",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -92,6 +100,7 @@
     },
     {
       "id": "dsd",
+      "name": "帝果",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -103,6 +112,7 @@
     },
     {
       "id": "yeguo",
+      "name": "野果",
       "version": "1.0.3",
       "adult": true,
       "api": 1,
@@ -114,6 +124,7 @@
     },
     {
       "id": "heitao",
+      "name": "黑桃",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -125,6 +136,7 @@
     },
     {
       "id": "beabox",
+      "name": "笔盒",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -136,6 +148,7 @@
     },
     {
       "id": "hanime1",
+      "name": "Hanime1",
       "version": "1.0.1",
       "adult": true,
       "api": 1,
@@ -147,6 +160,7 @@
     },
     {
       "id": "missav",
+      "name": "MissAV",
       "version": "1.0.3",
       "adult": true,
       "api": 1,
@@ -158,6 +172,7 @@
     },
     {
       "id": "lzzy",
+      "name": "量子资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -169,6 +184,7 @@
     },
     {
       "id": "bfzy",
+      "name": "暴风资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -180,6 +196,7 @@
     },
     {
       "id": "ffzy",
+      "name": "非凡资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -191,6 +208,7 @@
     },
     {
       "id": "jszy",
+      "name": "极速资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -202,6 +220,7 @@
     },
     {
       "id": "hnzy",
+      "name": "红牛资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -213,6 +232,7 @@
     },
     {
       "id": "modu",
+      "name": "魔都资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -224,6 +244,7 @@
     },
     {
       "id": "zy360",
+      "name": "360资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -235,6 +256,7 @@
     },
     {
       "id": "hhzy",
+      "name": "火狐资源",
       "version": "1.0.0",
       "adult": false,
       "api": 1,
@@ -246,6 +268,7 @@
     },
     {
       "id": "huangguo-old",
+      "name": "黄果旧版",
       "version": "1.0.0",
       "adult": true,
       "api": 1,
@@ -257,6 +280,7 @@
     },
     {
       "id": "duanju-one",
+      "name": "短剧one",
       "version": "1.0.0",
       "adult": true,
       "api": 1,
@@ -268,6 +292,7 @@
     },
     {
       "id": "huangdou",
+      "name": "黄豆",
       "version": "1.0.0",
       "adult": true,
       "api": 1,
@@ -279,6 +304,7 @@
     },
     {
       "id": "chaoliu",
+      "name": "潮流AV",
       "version": "1.0.9",
       "adult": true,
       "api": 1,
@@ -286,6 +312,18 @@
         "manifest.json": "c515430b6c0dd8adb80b275d86f78b4cf8f3b0a98d5fad3b887726e95bd810b1",
         "main.js": "5170db1d7c33875dd9db0239645111b6c17ed8e3b69ac1b4a150dea1e7e75d79",
         "runtime.js": "b987030ea7aa706eff5bb2a514080c01fd74112749c2e6dffaf07517de6b3c00"
+      }
+    },
+    {
+      "id": "taiquan",
+      "name": "泰圈",
+      "version": "1.0.0",
+      "adult": false,
+      "api": 2,
+      "sha256": {
+        "manifest.json": "13c9b01f5ef990764164ba8d579f5b52e8af6ff34dcaf635b3ac75c68a2fc081",
+        "main.js": "2774ae356e9cf8b0b561fe07ad501a3c898c6b9f56b1022574d0d2e18b8d3b13",
+        "runtime.js": "3a7d8dfcff6f37f04f151bde3efc433e16e293a3c50573bb5c413999794d1d33"
       }
     }
   ]
