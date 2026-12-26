@@ -1,0 +1,19 @@
+{
+  "id": "pinedrama",
+  "name": "PineDrama",
+  "version": "1.0.0",
+  "description": "字节海外短剧 · 全集免费 · 英语榜单与搜索",
+  "runtime": "js",
+  "api": 2,
+  "adult": false,
+  "hosts": [
+    "api.tiktokv.com",
+    "*.tiktokcdn.com",
+    "*.tiktokcdn-us.com"
+  ],
+  "capabilities": ["search"],
+  "baseUrl": "https://api.tiktokv.com",
+  "coverAspect": "portrait",
+  "allowEmptyCatalog": true,
+  "mediaReferer": "none"
+}
