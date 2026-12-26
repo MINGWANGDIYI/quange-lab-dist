@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generatedAt": "2026-12-24T05:37:31.072Z",
+  "generatedAt": "2026-12-26T07:23:08.186Z",
   "modules": [
     {
       "id": "huangguo-video",
@@ -240,6 +240,18 @@
         "manifest.json": "d3629b1198d099b950b8bde6b9fb83b7f3f5e7ce582df4916d052fa52c6dd007",
         "main.js": "72cf2d05957850410a5e6f332f7331f2034665a91e4383dbd8ca082988c60f89",
         "runtime.js": "5a26235b61836c2991ecde75a66f4632cd486dd935ed2d58d0a8c34b8d51f82c"
+      }
+    },
+    {
+      "id": "apibdzy",
+      "name": "百度资源",
+      "version": "1.0.0",
+      "adult": false,
+      "api": 1,
+      "sha256": {
+        "manifest.json": "b731f38eec379a9966bd347343eacdb934e978330bf129b8be86153523f7913a",
+        "main.js": "126c4fc98d95fcd831a1ccf6ada3e0d866cca09b015c1bd2eb9a218e8b6871f0",
+        "runtime.js": "6930fa6c174455fe5560b23180924ad0dfe5489f3f2e2c393c870386d0be1cec"
       }
     },
     {

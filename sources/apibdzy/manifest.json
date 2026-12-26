@@ -1,0 +1,21 @@
+{
+  "id": "apibdzy",
+  "name": "百度资源",
+  "version": "1.0.0",
+  "description": "综合影视 · AI短剧 · 苹果CMS",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "api.apibdzy.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "api.apibdzy.com"
+  ],
+  "baseUrl": "https://api.apibdzy.com",
+  "allowEmptyCatalog": true,
+  "mediaReferer": "none"
+}
