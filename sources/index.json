@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generatedAt": "2026-12-26T08:12:35.344Z",
+  "generatedAt": "2026-12-26T08:17:06.096Z",
   "modules": [
     {
       "id": "huangguo-video",
@@ -348,18 +348,6 @@
         "manifest.json": "970124b2e0f32098564e221d0a4838265ccc2f87e223e3f80a16785cda43229e",
         "main.js": "7fa196e720b297be6a148ad7bdf1b17b4ffb56c3522c7770d9355970a35073f7",
         "runtime.js": "39a2eaa01bf01be5de6c44d901cadda6200ba65aae532050e15b48cdeb1a3793"
-      }
-    },
-    {
-      "id": "dramabox",
-      "name": "DramaBox",
-      "version": "1.0.0",
-      "adult": false,
-      "api": 2,
-      "sha256": {
-        "manifest.json": "878a29a89336df5ef1145927749fcb9d344112f7b0e9aa693501984038771bb9",
-        "main.js": "7f9dc3995d62ee374368cb5d809467dabc02547d6dd516a771b06c24fb376b9c",
-        "runtime.js": "9751c2e13f25a0a5049386d7e7cd540b869af7b5a2e1beae656e7c2cbbbccc3e"
       }
     }
   ]
